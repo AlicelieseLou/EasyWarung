@@ -15,12 +15,6 @@ Manage sales, products, stock, users, and reports from one Windows desktop app �
 
 ---
 
-## 📸 Preview
-
-| Dashboard | Login |
-| :---: | :---: |
-| ![EasyWarung dashboard with daily sales summary](https://github.com/user-attachments/assets/4b8c7b4a-5fc0-44c2-8efb-6c9f5c90c31f) | ![EasyWarung login screen](https://github.com/user-attachments/assets/d4d1ab8e-5c3e-41cd-a09b-7b4d0d3f1c8a) |
-
 ## ✨ Features
 
 - **📊 Dashboard** — Daily sales summary, transaction count, and low-stock alerts at a glance.
